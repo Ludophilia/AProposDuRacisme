@@ -27,7 +27,9 @@ toute personne curieuse:
 * de comprendre exactement qu'est-ce que j'ai pu reprocher aux autres  
 * de voir les erreurs que j'ai pu faire au cours de ces 3 dernieres annees:
 	* exprimer ma colere a ce sujet, si bien que certaines personnes internes au
-	staff malintentionnees ont essaye de l'utiliser contre moi. 
+	staff malintentionnees ont essaye de l'utiliser contre moi, comme si c'etait
+	si (**anormal**)[https://fr.wikipedia.org/wiki/Police_du_ton] de ressentir
+	de la colere face a un manque de respect repete et a de l'injustice,
 	* parler de ce sujet sensible aux mauvaises personnes... ce qui m'a valu
 	exclusion et fausses accusations.
 * de constater ma progression sur ce sujet, du choc et de la colere initiale 
