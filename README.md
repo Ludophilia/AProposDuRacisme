@@ -56,7 +56,7 @@ toute personne curieuse:
 * de comprendre exactement ce que j'ai pu reprocher aux autres.
 * de voir les erreurs que j'ai pu faire au cours de ces 3 dernieres annees:
 	* exprimer ma colere a ce sujet aux mauvaises personnes, si bien que 
-	certaines internes au staff malintentionnees, ont essaye de
+	certaines internes au staff malintentionnees ont essaye de
 	l'utiliser contre moi, comme si c'etait si [anormal et inapproprie](https://fr.wikipedia.org/wiki/Police_du_ton)
 	de ressentir de la colere face a un **manque de respect repete** et a 
 	**l'injustice**,
@@ -119,11 +119,13 @@ d'autres personnes dans d'autres milieux valorisant l'intelligence et/ou
 la Culture ou elles sont aussi minoritaires faire plus ou moins les memes
 observations...
 
-**Je precise encore une fois:** ca ne concernait pas et ca n'a jamais concerne 
-tous les etudiants de 42.
+**Je precise encore une fois: ca ne concernait pas et ca n'a jamais concerne** 
+**tous les etudiants de 42.**
 
 Ce probleme revenait cependant suffisamment souvent au point:
-* d'agacer ("mais pour qui ils se prennent"...)
+* de profondement agacer (*"mais pour qui ils se prennent ceux la..."*) surtout 
+quand on fait son maximum pour rester agreable, professionnel et eviter de faire
+des histoires...
 * ou de mettre en place des dynamiques etranges ou je me retrouvais un peu
 malgre moi a **prouver ma valeur** a des gens plus jeunes que moi, paradoxalement
 aussi et a ma surprise souvent moins competents ou appliques, et qui n'avaient
