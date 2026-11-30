@@ -56,9 +56,8 @@ toute personne curieuse:
 * de comprendre exactement ce que j'ai pu reprocher aux autres.
 * de voir les erreurs que j'ai pu faire au cours de ces 3 dernieres annees:
 	* exprimer ma colere a ce sujet aux mauvaises personnes, si bien que 
-	certaines internes au staff, **malintentionnees**, ont essaye de
-	l'utiliser contre moi (pour me "punir", soit disant), comme si c'etait si
-	[anormal et inapproprie](https://fr.wikipedia.org/wiki/Police_du_ton)
+	certaines internes au staff malintentionnees, ont essaye de
+	l'utiliser contre moi, comme si c'etait si [anormal et inapproprie](https://fr.wikipedia.org/wiki/Police_du_ton)
 	de ressentir de la colere face a un **manque de respect repete** et a 
 	**l'injustice**,
 	* parler de ce sujet sensible aux mauvaises personnes... ce qui m'a valu
