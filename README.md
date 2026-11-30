@@ -32,21 +32,22 @@ pour moi en septembre 2022 quand je suis rentre a 42 **il y a plus de 4 ans**.
 
 Donc *"Est-ce que je vais me faire accuser?"* *"Qu'est-ce que je risque?"*?
 
-**...RIEN.**
+**...NON. RIEN. NADA. QUE DALLE.**
 
-J'ai franchement autre chose a faire que **pourrir la vie des autres** et 
-**j'aimerais qu'on ne pourrisse pas la mienne.** Je l'ai deja dit, je suis
-contre l'instauration d'un **climat de peur** (accusations, punitions,
-exclusion...).
+J'ai franchement autre chose a faire que de **pourrir la vie des autres** et je
+l'ai deja dit, je suis contre l'instauration d'un **climat de peur**
+(accusations, punitions, exclusion...).
 
-CELA DIT: **je ne me mettrai pas des oeilleres.** Ces problemes sont reels,
-et je ne les **nierai pas** pour rassurer qui que ce soit.
+CELA DIT, **j'aimerais AUSSI qu'on ne pourrisse pas la mienne** ou celle des
+personnes qui partageraient certains traits avec moi: **je ne me mettrai donc pas**
+**des oeilleres.** Ces problemes sont reels, et je ne les **nierai pas** pour
+rassurer qui que ce soit.
 
 J'ajouterai aussi au fur et a mesure a ce repo des copies de quelques
 messages que j'ai pu envoyer au Bocal depuis janvier 2024. Cela permettra a 
 toute personne curieuse:
 
-* de comprendre exactement qu'est-ce que j'ai pu reprocher aux autres  
+* de comprendre exactement ce que j'ai pu reprocher aux autres.
 * de voir les erreurs que j'ai pu faire au cours de ces 3 dernieres annees:
 	* exprimer ma colere a ce sujet, si bien que certaines personnes internes au
 	staff **malintentionnees** ont essaye de l'utiliser contre moi, comme si 
@@ -122,9 +123,9 @@ malgre moi a **prouver ma valeur** a des gens plus jeunes que moi, paradoxalemen
 aussi et a ma surprise souvent moins competents ou appliques, et qui n'avaient
 pas l'air, de mes observations tout du moins, de soumettre tout le monde aux 
 memes degres d'exigence...
-	* **prouver ma valeur**: **pas de traitement chaleureux ou en**
-	**egal** de leur part tant que je n'aurai pas montre certaines choses, 
-	souvent des **bonnes notes** ou atteindre un **certain niveau** dans la 
+	* **prouver ma valeur**: pas de traitement **chaleureux** ou en **egal**
+	de leur part tant que je n'aurai pas montre certaines choses, souvent 
+	des **bonnes notes** ou atteindre un **certain niveau** dans la 
 	piscine ou dans le Common Core.
 
 ## ...
