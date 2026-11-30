@@ -123,9 +123,9 @@ observations...
 **tous les etudiants de 42.**
 
 Ce probleme revenait cependant suffisamment souvent au point:
-* de profondement agacer (*"mais pour qui ils se prennent ceux la..."*) surtout 
-quand on fait son maximum pour rester agreable, professionnel et eviter de faire
-des histoires...
+* de profondement **agacer** (*"mais pour qui ils se prennent ceux la..."*) surtout 
+quand on fait son maximum pour rester **agreable**, **professionnel** et 
+eviter de **faire des histoires**...
 * ou de mettre en place des dynamiques etranges ou je me retrouvais un peu
 malgre moi a **prouver ma valeur** a des gens plus jeunes que moi, paradoxalement
 aussi et a ma surprise souvent moins competents ou appliques, et qui n'avaient
