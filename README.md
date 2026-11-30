@@ -20,6 +20,28 @@ le dernier message que j'ai envoye au Bocal de 42 le 28 septembre 2026,
 toujours sans reponse au 23 novembre 2026, presque 2 mois plus tard,
 mais en toute evidence, le message n'est clairement pas passe.
 
+Je vais commencer en allant directement a **l'essentiel**: si quelqu'un aurait
+peur de se faire **accuser** de quelque chose, ou croirait que je vais faire
+quoi que ce soit pour **nuire a qui que ce soit**, la reponse est...
+
+**...RIEN.**
+
+**Je ne ferai rien.** Ces histoires sont vraiment epuisantes. Ca fait
+**3 ans** bientot que ce je suis dessus (depuis 2024) et le probleme a commence
+pour moi en septembre 2022 quand je suis rentre a 42 **il y a plus de 4 ans**.
+
+Donc *"Est-ce que je vais me faire accuser?"* *"Qu'est-ce que je risque?"*?
+
+**...RIEN.**
+
+J'ai franchement autre chose a faire que **pourrir la vie des autres** et 
+**j'aimerais qu'on ne pourrisse pas la mienne.** Je l'ai deja dit, je suis
+contre l'instauration d'un **climat de peur** (accusations, punitions,
+exclusion...).
+
+CELA DIT: **je ne me mettrai pas des oeilleres.** Ces problemes sont reels,
+et je ne les **nierai pas** pour rassurer qui que ce soit.
+
 J'ajouterai aussi au fur et a mesure a ce repo des copies de quelques
 messages que j'ai pu envoyer au Bocal depuis janvier 2024. Cela permettra a 
 toute personne curieuse:
@@ -27,17 +49,19 @@ toute personne curieuse:
 * de comprendre exactement qu'est-ce que j'ai pu reprocher aux autres  
 * de voir les erreurs que j'ai pu faire au cours de ces 3 dernieres annees:
 	* exprimer ma colere a ce sujet, si bien que certaines personnes internes au
-	staff malintentionnees ont essaye de l'utiliser contre moi, comme si c'etait
-	si [anormal et inapproprie](https://fr.wikipedia.org/wiki/Police_du_ton)
-	de ressentir de la colere face a un **manque de respect repete** et a **l'injustice**,
+	staff **malintentionnees** ont essaye de l'utiliser contre moi, comme si 
+	c'etait si [anormal et inapproprie](https://fr.wikipedia.org/wiki/Police_du_ton)
+	de ressentir de la colere face a un **manque de respect repete** et a 
+	**l'injustice**,
 	* parler de ce sujet sensible aux mauvaises personnes... ce qui m'a valu
 	exclusion et fausses accusations.
 * de constater ma progression sur ce sujet, du choc et de la colere initiale 
 de se faire traiter d'une maniere assez nouvelle me concernant, a la recherche
-de solutions et la relative fatigue aujourd'hui. Je l'ai dit plus haut, je
-prefererais faire autre chose que de revenir sur ce sujet qui m'a tres 
-honnetement plus **sali** qu'autre chose en plus de me causer **problemes** 
-**sur problemes**.
+de solutions et la relative fatigue aujourd'hui. 
+
+Je l'ai dit plus haut, je prefererais faire autre chose que de revenir sur ce
+sujet qui m'a tres honnetement plus **sali** qu'autre chose en plus de me 
+causer **problemes sur problemes**.
 
 ## Racisme: de quoi je parlais concretement ?
 
