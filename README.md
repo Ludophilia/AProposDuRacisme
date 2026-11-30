@@ -31,13 +31,13 @@ quoi que ce soit pour **nuire a qui que ce soit**, la reponse est...
 **3 ans** bientot que ce je suis dessus (depuis 2024) et le probleme a commence
 pour moi en septembre 2022 quand je suis rentre a 42 **il y a plus de 4 ans**.
 
-Donc *"Est-ce que je vais me faire accuser?"*?
+Donc *"Est-ce que je vais me faire accuser?"*
 
 **...NON.**
 
-En cas de probleme, je remonte a la personne en question l'incident et on en
-discute un peu. Si elle continue et qu'on ne peut pas s'entendre, c'est chacun
-de son cote en ce qui me concerne.
+**En cas de probleme, je remonte a la personne en question l'incident et on en**
+**discute un peu. Si elle continue et qu'on ne peut pas s'entendre, c'est chacun**
+**de son cote en ce qui me concerne.**
 
 J'ai franchement autre chose a faire que de **pourrir la vie des autres**, avec
 tous les combats et demarches interminables que ca implique, et je
