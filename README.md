@@ -132,7 +132,7 @@ aussi et a ma surprise souvent moins competents ou appliques, et qui n'avaient
 pas l'air, de mes observations tout du moins, de soumettre tout le monde aux 
 memes degres d'exigence...
 	* **prouver ma valeur**: pas de traitement **chaleureux** ou en **egal**
-	de leur part tant que je n'aurai pas montre certaines choses, souvent 
+	de leur part tant que je n'aurais pas montre certaines choses, souvent 
 	des **bonnes notes** ou atteindre un **certain niveau** dans la 
 	piscine ou dans le Common Core.
 
