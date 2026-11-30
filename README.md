@@ -9,7 +9,8 @@ Je constate malheureusement beaucoup de peur et d'inquietude sur ce sujet,
 notamment depuis [L'Attentat de Trappes et de La Verriere](https://fr.wikipedia.org/wiki/Attentat_de_Trappes_et_La_Verri%C3%A8re)
 du 23 octobre 2026.
 
-Dans l'idee de **preciser** et **calmer** les choses, je vais donc une derniere fois:
+Dans l'idee de **preciser** et **calmer** les choses, je vais donc une
+derniere fois:
 
 * decrire et remettre en contexte ce que j'ai pu personnellement traverser a
 42 entre fin 2022 et debut 2026,
@@ -30,11 +31,16 @@ quoi que ce soit pour **nuire a qui que ce soit**, la reponse est...
 **3 ans** bientot que ce je suis dessus (depuis 2024) et le probleme a commence
 pour moi en septembre 2022 quand je suis rentre a 42 **il y a plus de 4 ans**.
 
-Donc *"Est-ce que je vais me faire accuser?"* *"Qu'est-ce que je risque?"*?
+Donc *"Est-ce que je vais me faire accuser?"*?
 
-**...RIEN.**
+**...NON.**
 
-J'ai franchement autre chose a faire que de **pourrir la vie des autres** et je
+En cas de probleme, je remonte a la personne en question l'incident et on en
+discute un peu. Si elle continue et qu'on ne peut pas s'entendre, c'est chacun
+de son cote en ce qui me concerne.
+
+J'ai franchement autre chose a faire que de **pourrir la vie des autres**, avec
+tous les combats et demarches interminables que ca implique, et je
 l'ai deja dit, je suis contre l'instauration d'un **climat de peur**
 (accusations, punitions, exclusion...).
 
@@ -49,16 +55,17 @@ toute personne curieuse:
 
 * de comprendre exactement ce que j'ai pu reprocher aux autres.
 * de voir les erreurs que j'ai pu faire au cours de ces 3 dernieres annees:
-	* exprimer ma colere a ce sujet, si bien que certaines personnes internes au
-	staff **malintentionnees** ont essaye de l'utiliser contre moi, comme si 
-	c'etait si [anormal et inapproprie](https://fr.wikipedia.org/wiki/Police_du_ton)
+	* exprimer ma colere a ce sujet aux mauvaises personnes, si bien que 
+	certaines internes au staff, **malintentionnees**, ont essaye de
+	l'utiliser contre moi (pour me "punir", soit disant), comme si c'etait si
+	[anormal et inapproprie](https://fr.wikipedia.org/wiki/Police_du_ton)
 	de ressentir de la colere face a un **manque de respect repete** et a 
 	**l'injustice**,
 	* parler de ce sujet sensible aux mauvaises personnes... ce qui m'a valu
 	exclusion et fausses accusations.
 * de constater ma progression sur ce sujet, du choc et de la colere initiale 
 de se faire traiter d'une maniere assez nouvelle me concernant, a la recherche
-de solutions et la relative fatigue aujourd'hui. 
+de solutions et la relative fatigue aujourd'hui.
 
 Je l'ai dit plus haut, je prefererais faire autre chose que de revenir sur ce
 sujet qui m'a tres honnetement plus **sali** qu'autre chose en plus de me 
