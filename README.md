@@ -1,9 +1,9 @@
 # A Propos du Racisme
 
-*Derniere mise a jour: lundi 26 novembre 2026.*
+*Derniere mise a jour: lundi 30 novembre 2026.*
 
 **Je prefererais sincerement me concentrer sur ma progression dans mon parcours**
-**plutot que de revenir une fois de plus sur cette histoire...** 
+**plutot que de revenir une fois de plus sur cette histoire...**
 
 Je constate malheureusement beaucoup de peur et d'inquietude sur ce sujet,
 notamment depuis [L'Attentat de Trappes et de La Verriere](https://fr.wikipedia.org/wiki/Attentat_de_Trappes_et_La_Verri%C3%A8re)
@@ -15,7 +15,7 @@ Dans l'idee de **preciser** puis **calmer** les choses, je vais donc une dernier
 42 entre fin 2022 et debut 2026,
 * expliquer quel est mon avis, mon sentiment et mes intentions a ce sujet.
 
-J'ai deja essaye de **preciser** puis **apaiser** les choses** a ce sujet dans
+J'ai deja essaye de **preciser** puis **apaiser** les choses a ce sujet dans
 le dernier message que j'ai envoye au Bocal de 42 le 28 septembre 2026,
 toujours sans reponse au 23 novembre 2026, presque 2 mois plus tard,
 mais en toute evidence, le message n'est clairement pas passe.
@@ -28,7 +28,7 @@ toute personne curieuse:
 * de voir les erreurs que j'ai pu faire au cours de ces 3 dernieres annees:
 	* exprimer ma colere a ce sujet, si bien que certaines personnes internes au
 	staff malintentionnees ont essaye de l'utiliser contre moi, comme si c'etait
-	si [**anormal et inapproprie**](https://fr.wikipedia.org/wiki/Police_du_ton)
+	si [anormal et inapproprie](https://fr.wikipedia.org/wiki/Police_du_ton)
 	de ressentir de la colere face a un **manque de respect repete** et a **l'injustice**,
 	* parler de ce sujet sensible aux mauvaises personnes... ce qui m'a valu
 	exclusion et fausses accusations.
@@ -89,16 +89,19 @@ la Culture ou elles sont aussi minoritaires faire plus ou moins les memes
 observations...
 
 **Je precise encore une fois:** ca ne concernait pas et ca n'a jamais concerne 
-tous les etudiants de 42. Ce probleme revenait cependant suffisamment souvent 
-au point d'agacer ("mais pour qui ils se prennent"...) ou de mettre en place des
-rapports de domination etranges ou je me retrouvais a **prouver ma valeur**
-(comprendre: **pas de traitement chaleureux ou en egal** de leur part tant que je
-n'aurai pas montre certaines choses, souvent des **bonnes notes** ou atteindre un
-**certain niveau** dans le Common Core, ce qui renforce d'ailleurs la these que le
-probleme, c'etait bien un prejuge d'incompetence...) a des gens pourtant plus 
-jeunes que moi, paradoxalement aussi et a ma surprise souvent moins competents
-ou appliques, et qui n'avaient pas l'air, de mes observations tout du moins,
-de soumettre tout le monde aux memes degres d'exigence...
+tous les etudiants de 42.
+
+Ce probleme revenait cependant suffisamment souvent au point:
+* d'agacer ("mais pour qui ils se prennent"...)
+* ou de mettre en place des dynamiques etranges ou je me retrouvais a 
+**prouver ma valeur** a des gens pourtant plus jeunes que moi, paradoxalement
+aussi et a ma surprise souvent moins competents ou appliques, et qui n'avaient
+pas l'air, de mes observations tout du moins, de soumettre tout le monde aux 
+memes degres d'exigence...
+	* **prouver ma valeur**: comprendre: **pas de traitement chaleureux ou en**
+	**egal** de leur part tant que je n'aurai pas montre certaines choses, 
+	souvent des **bonnes notes** ou atteindre un **certain niveau** dans la 
+	piscine ou dans le Common Core.
 
 <!-- Plus tard, -->
 
