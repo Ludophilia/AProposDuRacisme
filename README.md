@@ -32,7 +32,7 @@ pour moi en septembre 2022 quand je suis rentre a 42 **il y a plus de 4 ans**.
 
 Donc *"Est-ce que je vais me faire accuser?"* *"Qu'est-ce que je risque?"*?
 
-**...NON. RIEN. NADA. QUE DALLE.**
+**...RIEN.**
 
 J'ai franchement autre chose a faire que de **pourrir la vie des autres** et je
 l'ai deja dit, je suis contre l'instauration d'un **climat de peur**
