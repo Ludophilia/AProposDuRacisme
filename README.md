@@ -39,7 +39,7 @@ prefererais faire autre chose que de revenir sur ce sujet qui m'a tres
 honnetement plus **sali** qu'autre chose en plus de me causer **problemes** 
 **sur problemes**.
 
-## Racisme: de quoi je parle concretement ?
+## Racisme: de quoi je parlais concretement ?
 
 Le mot "racisme" ou "raciste" est employe dans des contextes tellement differents 
 qu'il a fini par perdre une partie de son sens. J'etais deja conscient de cela 
@@ -93,17 +93,19 @@ tous les etudiants de 42.
 
 Ce probleme revenait cependant suffisamment souvent au point:
 * d'agacer ("mais pour qui ils se prennent"...)
-* ou de mettre en place des dynamiques etranges ou je me retrouvais a 
-**prouver ma valeur** a des gens pourtant plus jeunes que moi, paradoxalement
+* ou de mettre en place des dynamiques etranges ou je me retrouvais un peu
+malgre moi a **prouver ma valeur** a des gens plus jeunes que moi, paradoxalement
 aussi et a ma surprise souvent moins competents ou appliques, et qui n'avaient
 pas l'air, de mes observations tout du moins, de soumettre tout le monde aux 
 memes degres d'exigence...
-	* **prouver ma valeur**: comprendre: **pas de traitement chaleureux ou en**
+	* **prouver ma valeur**: **pas de traitement chaleureux ou en**
 	**egal** de leur part tant que je n'aurai pas montre certaines choses, 
 	souvent des **bonnes notes** ou atteindre un **certain niveau** dans la 
 	piscine ou dans le Common Core.
 
-<!-- Plus tard, -->
+## ...
+
+*Plus tard...*
 
 ## Liste des messages 
 
@@ -111,5 +113,5 @@ memes degres d'exigence...
 mais neanmoins non sans une certaine colere, les petits incidents que j'ai pu
 rencontrer pendant ma piscine de septembre 2022 et pendant les 1 an qui ont
 suivi, et comment ca a pu affecter ma progression dans un parcours concu
-autour du travail de groupe "en pair a pair". 
+autour du travail de "de pair a pair".
 * ...
